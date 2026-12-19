@@ -1,1 +1,0 @@
-esse é um repositório para praticar meus exercícios em python
