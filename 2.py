@@ -17,24 +17,20 @@ print(teste4)
 '''
 
 
-def analisar_frase(frase):
 
-    palavras = frase.split() 
+def analisar_nomes(nome):
+    separar_nome = nome.split()
+    q_palavras = len(separar_nome)
+    maior_palavra = max(separar_nome, key=len)
+    quantidade_a = nome.lower().count("a")
+    name_upper = nome.upper()
+    caracteres = len(nome.replace(' ', ''))
 
-    quantidade_palavras = len(palavras)
+    print(f"Quantidades de palavras: {q_palavras}")
+    print(f"Maior palavra: {maior_palavra}")
+    print(f"Quantidades de letras A: {quantidade_a}")
+    print(f"Quantidades de caracteres: {caracteres}")
+    print(name_upper)
 
-    maior_palavra = max(palavras, key=len)
-
-    quantidade_a = frase.lower().count('a')
-
-    caracteres = len(frase.replace(' ', ''))
-
-    print(f'Quantidade de palavras: {quantidade_palavras}')
-    print(f'Maior palavra: {maior_palavra}')
-    print(f'Quantidade de letras A: {quantidade_a}')
-    print(f'Caracteres sem espaços: {caracteres}')
-
-
-texto = input('Digite uma frase: ')
-
-analisar_frase(texto)
+receber_nome = input("Qual o seu nome completo? ")
+analisar_nomes(receber_nome)
